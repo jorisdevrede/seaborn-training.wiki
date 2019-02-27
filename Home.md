@@ -1,6 +1,7 @@
-Welcome to this Seaborn visualization training! Here are a number of practical exercises to help you get going with visualizations.
+Welcome to this Seaborn visualization training! Here are a number of practical exercises to help you get going with visualizing your data.
 
 ### Prerequisites
+- Life is better with Python. Go to [Codecademy](https://www.codecademy.com/learn/learn-python) for the basics.
 
 <br/>
 
