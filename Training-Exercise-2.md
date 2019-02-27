@@ -37,6 +37,10 @@ In this exercise you are going to work with the scatterplot of the Seaborn packa
 
 4. Scale the size of the points
 
+   In the plot of step 3 the points are different sizes, but it's not very clear to see. That's because the range of the sizes is limited by default. Can you plot the table sizes with an increased range?
+
+   **HINT** Try the tuple `(10, 300)` as the size range parameter.
+
 
 
 <br/>[Solutions to Exercise 2]()<br/><br/>
