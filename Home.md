@@ -11,5 +11,7 @@ Welcome to this Seaborn visualization training! Here are a number of practical e
 <br/>
 
 ### Start the Training
+When you are fully prepared, you can start the training [here](https://github.com/jorisdevrede/seaborn-training/wiki/Training).
 
+<br/>
 
