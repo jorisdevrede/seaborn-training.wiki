@@ -25,3 +25,11 @@ plt.subplots()
 sns.scatterplot(x="total_bill", y="tips", size="size", data=tips)
 display()
 ```
+
+<br/>
+
+4. Scale the size of the points
+```python
+sns.scatterplot(x="total_bill", y="tips", size="size", sizes=(10, 300), data=tips)
+```
+<br/>
