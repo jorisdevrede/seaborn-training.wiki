@@ -27,4 +27,18 @@ In this exercise you are going to look at categorical plots using bars and boxes
 
    **HINT** When you are unsure which column holds the data about lunch and dinner, you can look it up with the `display()` function on the `tips` dataset.
 
+<br/>
+
+<details>
+<summary>Bonus (Optional)</summary>
+<br/>
+
+There are more variations to the boxplot theme, for example the violinplot. Can you make a violinplot on tips per day of the week, which is split by men and women?
+
+<br/>
+
+</details>
+
+
+
 <br>[Solutions to Exercise 3](https://github.com/jorisdevrede/seaborn-training/wiki/Solutions-Exercise-3)<br/><br/>
