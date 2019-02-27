@@ -1,2 +1,5 @@
 [Home](https://github.com/jorisdevrede/seaborn-training/wiki/)<br/>
 &nbsp;&nbsp; [Preparation](https://github.com/jorisdevrede/seaborn-training/wiki/Preparation)
+
+[Training](https://github.com/jorisdevrede/seaborn-training/wiki/Training)<br/>
+&nbsp;&nbsp; [Exercise 1](https://github.com/jorisdevrede/seaborn-training/wiki/Training-Exercise-1)
