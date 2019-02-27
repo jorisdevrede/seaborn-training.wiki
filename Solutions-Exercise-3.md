@@ -27,4 +27,12 @@
    - Lunch is (probably) only served on Thursdays and Fridays.
    - More dinners are served in the weekend than during the week.
 
+<br/>
+
+Bonus
+```python
+sns.violinplot(x="day", y="tip", hue="sex", data=tips)
+```
+
+<br/>
 
