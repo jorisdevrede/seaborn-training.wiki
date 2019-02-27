@@ -9,7 +9,7 @@ In this exercise you will first load the sample data that you are going to use f
 
 <br/>
 
-2. Print the variable
+2. Print the tips variable
 
    To verify that your successfully loaded the dataset you can use the `print` function on the tips variable. Give it a try and see what happens.
 
