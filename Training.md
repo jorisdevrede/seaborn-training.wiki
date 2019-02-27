@@ -1,0 +1,4 @@
+This training consists of exercises that can be performed using a notebook, where each exercise builds on the previous one.
+
+# Exercises
+## &nbsp;&nbsp;[Exercise 1]() 
