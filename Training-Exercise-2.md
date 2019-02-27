@@ -31,6 +31,12 @@ In this exercise you are going to work with the scatterplot of the Seaborn packa
 
 3. Distinguish between tables sizes
 
-   
+   You can also differentiate the points in your plot using different sizes. This visualization lends itself particularly well to show the different table sizes in your tips plot. Make a scatterplot shows this distinction.
+
+<br/>
+
+4. Scale the size of the points
+
+
 
 <br/>[Solutions to Exercise 2]()<br/><br/>
