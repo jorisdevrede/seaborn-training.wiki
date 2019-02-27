@@ -19,4 +19,4 @@ In this exercise you will first load the sample data that you are going to use f
 
    Databricks Notebooks have a special `display` function, which is like a print function on steroids. Replace the print function with the display function and look at the results.
 
-<br/>[Solution to exercise 1]()<br/><br/>
+<br/>[Solution to exercise 1](https://github.com/jorisdevrede/seaborn-training/wiki/Solutions-Exercise-1)<br/><br/>
