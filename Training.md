@@ -5,3 +5,4 @@ This Seaborn visualization training consists of exercises that can be performed 
 # Exercises
 ## &nbsp;&nbsp;[Exercise 1](https://github.com/jorisdevrede/seaborn-training/wiki/Training-Exercise-1) 
 ## &nbsp;&nbsp;[Exercise 2](https://github.com/jorisdevrede/seaborn-training/wiki/Training-Exercise-2) 
+## &nbsp;&nbsp;[Exercise 3](https://github.com/jorisdevrede/seaborn-training/wiki/Training-Exercise-3) 
