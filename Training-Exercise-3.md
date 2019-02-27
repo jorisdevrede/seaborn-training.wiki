@@ -25,4 +25,4 @@ In this exercise you are going to look at categorical plots using bars and boxes
    
    In exercise 2 you distinguished between smokers and non-smokers using color. You can do the same for lunch and dinner in the boxplot of step 3. What information can you derive from this new visualization?
 
-<br>[Solutions to Exercise 3]()<br/><br/>
+<br>[Solutions to Exercise 3](https://github.com/jorisdevrede/seaborn-training/wiki/Solutions-Exercise-3)<br/><br/>
