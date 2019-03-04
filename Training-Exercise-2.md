@@ -1,4 +1,4 @@
-# Scatterplot Visualization
+# Scatter
 In this exercise you are going to work with the scatterplot of the Seaborn package. The scatterplot is a visualization that creates points on a grid.
 
 <br/>
