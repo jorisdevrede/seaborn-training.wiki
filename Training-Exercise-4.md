@@ -33,7 +33,7 @@ In this exercise you are going to get your hands on the lineplot. For this exerc
 
 <br/>
 
-5. Line up the "fmri" data
+5. Line up the fmri data
 
    Create a lineplot with the fmri data in which time is the horizontal dimension and the other scalar the vertical dimension. Make it a default type plot that shows the 95% confidence interval.
 
