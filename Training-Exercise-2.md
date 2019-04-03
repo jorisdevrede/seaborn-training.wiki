@@ -43,4 +43,4 @@ In this exercise you are going to work with the scatterplot of the Seaborn packa
 
 
 
-<br/>[Solutions to Exercise 2]()<br/><br/>
+<br/>[Solutions to exercise 2](https://github.com/jorisdevrede/seaborn-training/wiki/Solutions-Exercise-2)<br/><br/>
