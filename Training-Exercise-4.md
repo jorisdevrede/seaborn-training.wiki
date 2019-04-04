@@ -15,7 +15,7 @@ In this exercise you are going to get your hands on the lineplot. For this exerc
 
 <br/>
 
-2. Plot average passengers per year per month
+2. Plot average number of passengers per year per month
 
    The flights dataset contains two scalar values; the year and the passenger count. These two values can be plotted against each other using a lineplot. Can you create a [lineplot](https://seaborn.pydata.org/generated/seaborn.lineplot.html) with the year on the `x` axis and the passengers on the `y` axis?
 
@@ -27,19 +27,26 @@ In this exercise you are going to get your hands on the lineplot. For this exerc
 
 <br/>
 
-4. Load the "fmri" dataset
+4. Plot the total number of flights per year
+
+   Find out how to plot the total number of flights per year in stead of the average per month
+
+<br/>
+
+
+5. Load the "fmri" dataset
 
    Let's load another dataset to create a different lineplot. The "fmri" example data is perfect for this. Can you load the data and find the two scalar columns?
 
 <br/>
 
-5. Line up the fmri data
+6. Line up the fmri data
 
    Create a lineplot with the fmri data in which time is the horizontal dimension and the other scalar the vertical dimension. Make it a default type plot that shows the 95% confidence interval.
 
 <br/>
 
-6. Split lines by event
+7. Split lines by event
 
    A lineplot can be split by category too, just like the other types of plots. Can you split the fmri lineplot by event type?
    
