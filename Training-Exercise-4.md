@@ -15,7 +15,7 @@ In this exercise you are going to get your hands on the lineplot. For this exerc
 
 <br/>
 
-2. Plot average passengers per year
+2. Plot average passengers per year per month
 
    The flights dataset contains two scalar values; the year and the passenger count. These two values can be plotted against each other using a lineplot. Can you create a [lineplot](https://seaborn.pydata.org/generated/seaborn.lineplot.html) with the year on the `x` axis and the passengers on the `y` axis?
 
