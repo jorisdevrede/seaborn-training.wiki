@@ -4,7 +4,7 @@ import seaborn as sns
 import matplotlib.pyplot as plt
 
 plt.subplots()
-sns.scatterplot(x="total_bill", y="tips", data=tips)
+sns.scatterplot(x="total_bill", y="tip", data=tips)
 display()
 ```
 
@@ -13,7 +13,7 @@ display()
 2. Distinguish between smokers and non-smokers
 ```python
 plt.subplots()
-sns.scatterplot(x="total_bill", y="tips", hue="smoker", style="smoker", data=tips)
+sns.scatterplot(x="total_bill", y="tip", hue="smoker", style="smoker", data=tips)
 display()
 ```
 
@@ -22,7 +22,7 @@ display()
 3. Distinguish between table sizes
 ```python
 plt.subplots()
-sns.scatterplot(x="total_bill", y="tips", size="size", data=tips)
+sns.scatterplot(x="total_bill", y="tip", size="size", data=tips)
 display()
 ```
 
@@ -30,6 +30,6 @@ display()
 
 4. Scale the size of the points
 ```python
-sns.scatterplot(x="total_bill", y="tips", size="size", sizes=(10, 300), data=tips)
+sns.scatterplot(x="total_bill", y="tip", size="size", sizes=(10, 300), data=tips)
 ```
 <br/>
