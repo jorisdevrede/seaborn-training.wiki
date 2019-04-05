@@ -29,7 +29,7 @@ In this exercise you are going to get your hands on the lineplot. For this exerc
 
 4. Plot the total number of passengers per year
 
-   Find out how to plot the total number of flights per year instead of the average per month
+   Find out how to plot the total number of passengers per year instead of the average per month
 
 <br/>
 
